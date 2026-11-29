@@ -5,7 +5,7 @@
 	interrupt-parent = <0x10000000>;
 	#address-cells = <0x02>;
 	#size-cells = <0x02>;
-	model = "BYD G98 Compiled By yifengyou v2026.10.26-23:03:40";
+	model = "BDY G98 Compiled By yifengyou v2026.10.26-23:03:40";
 
 	aliases {
 		ethernet1 = "/pcie@fe170000";
